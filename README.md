@@ -1,2 +1,12 @@
 # CS330-Final-Project
 This is my final project for class CS 330 at SNHU
+
+1. How do I approach designing software?
+While working on this project, I've learned a lot about how to use OpenGL to create scenes with 3D objects, as well as adding textures, lighting, different view perspectives, and collisions.  When it came to my design process, I first referenced the original images I took.  I then broke down each object in the scene by breaking them down into smaller shapes if applicable.  I then planned where I wanted to place each object.  Afterwards I added textures that fit each object, and then added my lighting and modified it to light my scene the exact way I wanted it to look.  Afterwards I reviewed my scene and the objects to make small changes, such as recentering my scene and adjusting the positions of some lights.
+This class has taught me multiple techniques that I believe could be helpful towards me, especially as someone that is interested in creating video games.  Week 8s assignment even taught me how to create collisions to create a scene involving boxes and circles, which I decided to make into an interactive brick breaker-esque game.
+
+2. How do I approach developing programs?
+I already implemented a development process from previous classes for this class.  I simply break down my development into smaller tasks, which I then build upon until all my work comes together under one project.  This ensures that I meet all of the requirements, but also lets me debug my code easier since it's in smaller parts before they're combined into one.  By using iteration, I am able to continuously test my code, and improve it.  Each milestone that I worked on for my scene allowed me to build up upon the work from the previous weeks milestone.  This helped me with becoming comfortable with the code, and in my professional life, this could help with building a habit that allows me to develop, code, and debug efficiently.
+
+3. How can computer science help me in reaching my goals?
+Having knowledge on computational graphics and visualizations can make my future educational and professional work projects more visually pleasing as I can implement 3D scenes, along with textures and lighting.  As I've stated previously, I'm interested particularly in developing video games as a profession, therefore I this knowledge becomes extremely valuable for creating games that use OpenGL.
