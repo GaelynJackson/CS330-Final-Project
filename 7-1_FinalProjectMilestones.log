@@ -1,0 +1,7 @@
+﻿  MainCode.cpp
+  SceneManager.cpp
+C:\Users\wayde\OneDrive\Desktop\GG\School Work\CS-330\CS330Content\Projects\7-1_FinalProjectMilestones\Source\SceneManager.cpp(228,16): warning C4018: '<': signed/unsigned mismatch
+C:\Users\wayde\OneDrive\Desktop\GG\School Work\CS-330\CS330Content\Projects\7-1_FinalProjectMilestones\Source\SceneManager.cpp(659,65): warning C4305: 'argument': truncation from 'double' to 'float'
+C:\Users\wayde\OneDrive\Desktop\GG\School Work\CS-330\CS330Content\Projects\7-1_FinalProjectMilestones\Source\SceneManager.cpp(697,67): warning C4244: 'argument': conversion from 'double' to 'float', possible loss of data
+  Generating Code...
+  7-1_FinalProjectMilestones.vcxproj -> C:\Users\wayde\OneDrive\Desktop\GG\School Work\CS-330\CS330Content\Projects\7-1_FinalProjectMilestones\Debug\7-1_FinalProjectMilestones.exe
